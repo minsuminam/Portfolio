@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Noto+Sans+KR:wght@300;400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Noto Sans KR", ui-sans-serif, system-ui, sans-serif;
+  --color-anua-bg: #FFFFFF;
+  --color-anua-green: #7C9070; /* Anua Signature Sage Green */
+  --color-anua-ink: #333333;
+  --color-anua-muted: #F5F5F5;
+  --color-anua-border: #E5E5E5;
+}
+
+@layer base {
+  body {
+    @apply bg-anua-bg text-anua-ink font-sans antialiased;
+  }
+}
